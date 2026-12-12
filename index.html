@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Olivia Lam portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a statistics and data science student interested in data, marketing and business analytics. It has an illustrated hero with an easel painting of a chart, an about section, project case studies, an experience timeline, a photography and film section linking to Instagram and contact links. Bold olive green and hot pink palette with a big display typeface, like a designer's one-page portfolio.">
+<meta name="claude:search" content="A personal portfolio website for a statistics and data science student interested in data, marketing and business analytics. It has a hero with a portrait photo, an about section, project cards with screenshots, an experience timeline, a photography and film section linking to Instagram and contact links. Bold olive green and hot pink palette with a big display typeface, like a designer's one-page portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -46,7 +46,9 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.14);o
 .btn:focus-visible{outline:3px solid var(--pk);outline-offset:3px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
 .tags span{font-size:14px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.12)}
-@media(max-width:780px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:440px;margin-inline:auto;display:block}}
+.me{margin:0;justify-self:center;max-width:420px;width:100%;border-radius:28px;overflow:hidden;border:8px solid var(--olt);box-shadow:0 24px 48px rgba(0,0,0,.3);transform:rotate(2deg);background:var(--olt)}
+.me img{display:block;width:100%;height:auto}
+@media(max-width:780px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.me{max-width:340px}}
 </style>
 <header class="band hero">
 <div class="wrap">
@@ -57,50 +59,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.14);o
 <div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn" href="https://www.linkedin.com/in/olivia-lam-6a056a259/">LinkedIn</a></div>
 <div class="tags"><span>Data analytics</span><span>Marketing analytics</span><span>Business analysis</span><span>Python · R · Tableau</span></div>
 </div>
-<svg viewBox="0 0 480 500" role="img" aria-label="An easel holding a painted canvas of a rising bar chart, with paint palette and an olive branch">
-<defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e7026"/><stop offset="1" stop-color="#3f4d17"/></linearGradient>
-<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#a86b33"/></linearGradient>
-</defs>
-<circle cx="250" cy="230" r="210" fill="url(#sky)"/>
-<ellipse cx="240" cy="478" rx="190" ry="16" fill="#2a330e" opacity=".6"/>
-<!-- easel legs -->
-<path d="M175 120 L105 478" stroke="url(#wood)" stroke-width="16" stroke-linecap="round"/>
-<path d="M305 120 L375 478" stroke="url(#wood)" stroke-width="16" stroke-linecap="round"/>
-<path d="M240 90 L240 478" stroke="#8a5528" stroke-width="12" stroke-linecap="round"/>
-<rect x="120" y="356" width="240" height="16" rx="6" fill="#b47a3e"/>
-<rect x="120" y="368" width="240" height="5" fill="#7c4c22"/>
-<!-- canvas -->
-<rect x="96" y="70" width="290" height="292" rx="6" fill="#3a2a14" opacity=".35" transform="translate(8 8)"/>
-<rect x="96" y="70" width="290" height="292" rx="6" fill="#fbfbf6"/>
-<rect x="96" y="70" width="290" height="292" rx="6" fill="none" stroke="#e4e4d8" stroke-width="3"/>
-<!-- painted bars -->
-<g stroke-linecap="round">
-<path d="M136 320 Q140 290 137 268" stroke="#9fb35a" stroke-width="30"/>
-<path d="M186 320 Q190 270 186 236" stroke="#7c9136" stroke-width="30"/>
-<path d="M236 320 Q240 250 236 196" stroke="#4a5a1c" stroke-width="30"/>
-<path d="M286 320 Q290 230 286 160" stroke="#c48a55" stroke-width="30"/>
-<path d="M336 320 Q340 200 336 118" stroke="#a0632e" stroke-width="30"/>
-</g>
-<path d="M120 334 H366" stroke="#16180f" stroke-width="3" stroke-linecap="round"/>
-<path d="M130 262 C190 226 250 186 342 104" stroke="#16180f" stroke-width="3.5" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
-<circle cx="342" cy="104" r="7" fill="#16180f"/>
-<!-- palette -->
-<g transform="translate(300 392) rotate(-12)">
-<path d="M0 30 C0 -6 70 -18 118 4 C150 18 140 50 110 52 C92 53 96 70 78 74 C40 82 0 64 0 30Z" fill="#e9d6b4"/>
-<path d="M0 30 C0 50 20 66 50 72" stroke="#c9b28a" stroke-width="4" fill="none"/>
-<ellipse cx="80" cy="56" rx="10" ry="8" fill="#3f4d17"/>
-<circle cx="30" cy="22" r="11" fill="#a0632e"/><circle cx="60" cy="12" r="10" fill="#f5c542"/><circle cx="92" cy="16" r="10" fill="#4a7bd1"/><circle cx="114" cy="34" r="9" fill="#9fb35a"/><circle cx="26" cy="50" r="9" fill="#fbfbf6"/>
-</g>
-<!-- brush -->
-<g transform="translate(70 380) rotate(-35)"><rect x="0" y="0" width="110" height="9" rx="4" fill="#16180f"/><rect x="106" y="-1" width="18" height="11" fill="#c0c4c8"/><path d="M124 -2 Q146 4 124 12Z" fill="#a0632e"/></g>
-<!-- olive branch -->
-<g transform="translate(372 52) rotate(28)">
-<path d="M0 0 C20 30 30 70 26 120" stroke="#6b5a2a" stroke-width="4" fill="none"/>
-<g fill="#9fb35a"><ellipse cx="8" cy="22" rx="18" ry="6" transform="rotate(-35 8 22)"/><ellipse cx="30" cy="44" rx="18" ry="6" transform="rotate(30 30 44)"/><ellipse cx="16" cy="66" rx="18" ry="6" transform="rotate(-30 16 66)"/><ellipse cx="36" cy="90" rx="18" ry="6" transform="rotate(25 36 90)"/></g>
-<ellipse cx="22" cy="78" rx="7" ry="9" fill="#2b3410"/><ellipse cx="20" cy="76" rx="2.5" ry="3" fill="#6b7d33"/>
-</g>
-</svg>
+<figure class="me"><img src="img/olivia.jpg" alt="Headshot of Olivia Lam on the UCLA campus" width="900" height="1149"></figure>
 </div>
 </header>
 
@@ -126,7 +85,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.14);o
 .work h2{margin-bottom:clamp(24px,3vw,40px)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .card{background:var(--bg);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card .art{height:180px;display:block}
+.card .art{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
 .card .body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card h3{font-size:28px}
 .card .kind{font-size:14px;color:var(--mute)}
@@ -146,11 +105,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.14);o
 <h2>Selected work</h2>
 <div class="cards">
 <article class="card">
-<svg class="art" viewBox="0 0 600 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<rect width="600" height="180" fill="#16180f"/>
-<circle cx="170" cy="200" r="150" fill="#2a2d22"/><circle cx="170" cy="200" r="120" fill="none" stroke="#3a3e30" stroke-width="2"/><circle cx="170" cy="200" r="95" fill="none" stroke="#3a3e30" stroke-width="2"/><circle cx="170" cy="200" r="46" fill="#a0632e"/><circle cx="170" cy="200" r="6" fill="#16180f"/>
-<g fill="#f5c542"><path d="M360 60 l9 18 20 3 -14 14 3 20 -18 -9 -18 9 3 -20 -14 -14 20 -3z"/><path d="M420 60 l9 18 20 3 -14 14 3 20 -18 -9 -18 9 3 -20 -14 -14 20 -3z"/><path d="M480 60 l9 18 20 3 -14 14 3 20 -18 -9 -18 9 3 -20 -14 -14 20 -3z"/><path d="M540 60 l9 18 20 3 -14 14 3 20 -18 -9 -18 9 3 -20 -14 -14 20 -3z" opacity=".3"/></g>
-</svg>
+<img class="art" src="img/refrain.jpg" alt="Screenshot of the Refrain homepage" loading="lazy" width="1280" height="800">
 <div class="body">
 <span class="kind">Independent product · JavaScript, Node.js, Supabase</span>
 <h3>Refrain</h3>
@@ -160,13 +115,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.14);o
 </div>
 </article>
 <article class="card">
-<svg class="art" viewBox="0 0 600 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<rect width="600" height="180" fill="#f5c542"/>
-<g><rect x="60" y="40" width="70" height="110" rx="4" fill="#4a7bd1"/><rect x="138" y="28" width="60" height="122" rx="4" fill="#a0632e"/><rect x="206" y="50" width="78" height="100" rx="4" fill="#4a5a1c"/><rect x="292" y="34" width="56" height="116" rx="4" fill="#fbfbf6"/></g>
-<rect x="40" y="150" width="330" height="10" fill="#a86b33"/>
-<g fill="#16180f"><ellipse cx="470" cy="110" rx="56" ry="40"/><circle cx="430" cy="66" r="16"/><circle cx="510" cy="66" r="16"/></g>
-<g fill="#f5c542"><circle cx="452" cy="104" r="6"/><circle cx="488" cy="104" r="6"/></g><ellipse cx="470" cy="122" rx="9" ry="6" fill="#a0632e"/>
-</svg>
+<img class="art" src="img/paws.jpg" alt="Screenshot of the Paws for Perspective homepage" loading="lazy" width="1280" height="800">
 <div class="body">
 <span class="kind">Research and data storytelling · Web</span>
 <h3>Paws for Perspective</h3>
@@ -219,7 +168,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.14);o
 </style>
 <section class="band creative" id="creative">
 <div class="wrap">
-<div><h2>The creative side</h2><p>Behind the camera is where I think most visually. I shoot photography and have worked on photoshoots and film sets.</p></div>
+<div><h2>The creative side</h2><p>Behind the camera is what I love the most. I shoot photography and have worked on photoshoots and film sets.</p></div>
 <div class="crafts">
 <a href="https://www.instagram.com/olivejunee/"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="16" width="40" height="28" rx="5" fill="#fff"/><rect x="16" y="10" width="14" height="8" rx="2" fill="#fff"/><circle cx="26" cy="30" r="9" fill="#16180f"/><circle cx="26" cy="30" r="4" fill="#4a7bd1"/></svg>Photography</a>
 <a href="https://www.instagram.com/olivejunee/"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="20" width="40" height="24" rx="2" fill="#fff"/><path d="M6 12 L44 6 L46 14 L8 20Z" fill="#16180f"/><path d="M14 11 L18 18 M24 9.5 L28 16.5 M34 8 L38 15" stroke="#fff" stroke-width="3"/></svg>Film</a>
